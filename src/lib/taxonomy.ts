@@ -49,6 +49,8 @@ const AREA_SLUGS = new Set([
   "chosen-path",
   "bosses-by-area",
   "camp-guide",
+  "missables",
+  "how-to-save",
 ]);
 
 const CHARACTER_SLUGS = new Set([

@@ -21,6 +21,8 @@ const ALL_PAGES: RelatedPage[] = [
   { slug: "abbest-cave", title: "Abbest Cave", description: "DANGER dungeon walkthrough" },
   { slug: "chosen-path", title: "Chosen Path", description: "Branching routes & endings" },
   { slug: "camp-guide", title: "Camp Guide", description: "Upgrades, relationships & Lumina" },
+  { slug: "missables", title: "Missables", description: "5 trophies you can lose" },
+  { slug: "how-to-save", title: "How to Save", description: "Autosave, flags & camp" },
   { slug: "weapons-tier-list", title: "Weapons Tier List", description: "All weapons ranked" },
   { slug: "side-quests", title: "Side Quests", description: "Optional quests & rewards" },
   { slug: "trophy-guide", title: "Trophy Guide", description: "All achievements" },

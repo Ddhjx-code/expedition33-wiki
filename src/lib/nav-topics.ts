@@ -451,6 +451,8 @@ export const TOPICS: NavTopic[] = [
       { slug: "abbest-cave", title: "Abbest Cave" },
       { slug: "chosen-path", title: "Chosen Path" },
       { slug: "camp-guide", title: "Camp Guide" },
+      { slug: "missables", title: "Missables" },
+      { slug: "how-to-save", title: "How to Save" },
       { slug: "interactive-map", title: "Interactive Map" },
       { slug: "world-lore", title: "World & Story" },
       { slug: "spring-meadows", title: "Spring Meadows" },
