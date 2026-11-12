@@ -42,3 +42,4 @@ next-env.d.ts
 # Contains outreach plans, community-rule workarounds, and competitive analysis.
 # Publishing it would be reputationally damaging (e.g. Reddit ban risk).
 /marketing/
+.env*

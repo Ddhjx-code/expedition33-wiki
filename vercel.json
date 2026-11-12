@@ -120,11 +120,6 @@
       "permanent": true
     },
     {
-      "source": "/Esquie",
-      "destination": "/characters",
-      "permanent": true
-    },
-    {
       "source": "/Endings",
       "destination": "/endings-explained",
       "permanent": true
@@ -375,11 +370,6 @@
       "permanent": true
     },
     {
-      "source": "/Gustave",
-      "destination": "/characters",
-      "permanent": true
-    },
-    {
       "source": "/Jar",
       "destination": "/Enemies",
       "permanent": true
@@ -395,28 +385,13 @@
       "permanent": true
     },
     {
-      "source": "/Lune",
-      "destination": "/characters",
-      "permanent": true
-    },
-    {
       "source": "/Luster",
       "destination": "/Enemies",
       "permanent": true
     },
     {
-      "source": "/Maelle",
-      "destination": "/characters",
-      "permanent": true
-    },
-    {
       "source": "/Mime",
       "destination": "/boss-guide",
-      "permanent": true
-    },
-    {
-      "source": "/Monoco",
-      "destination": "/characters",
       "permanent": true
     },
     {
@@ -475,11 +450,6 @@
       "permanent": true
     },
     {
-      "source": "/Sciel",
-      "destination": "/characters",
-      "permanent": true
-    },
-    {
       "source": "/Sirene",
       "destination": "/boss-guide",
       "permanent": true
@@ -516,11 +486,6 @@
     },
     {
       "source": "/Tiffanie",
-      "destination": "/characters",
-      "permanent": true
-    },
-    {
-      "source": "/Verso",
       "destination": "/characters",
       "permanent": true
     },
@@ -755,8 +720,48 @@
       "permanent": true
     },
     {
-      "source": "/characters/:path*",
-      "destination": "/characters",
+      "source": "/enemies",
+      "destination": "/Enemies",
+      "permanent": true
+    },
+    {
+      "source": "/haircuts",
+      "destination": "/Haircuts",
+      "permanent": true
+    },
+    {
+      "source": "/outfits",
+      "destination": "/Outfits",
+      "permanent": true
+    },
+    {
+      "source": "/characters/eloise",
+      "destination": "/Eloise",
+      "permanent": true
+    },
+    {
+      "source": "/characters/Eloise",
+      "destination": "/Eloise",
+      "permanent": true
+    },
+    {
+      "source": "/characters/jules",
+      "destination": "/Jules",
+      "permanent": true
+    },
+    {
+      "source": "/characters/Jules",
+      "destination": "/Jules",
+      "permanent": true
+    },
+    {
+      "source": "/characters/lucie",
+      "destination": "/Lucie",
+      "permanent": true
+    },
+    {
+      "source": "/characters/Lucie",
+      "destination": "/Lucie",
       "permanent": true
     }
   ]

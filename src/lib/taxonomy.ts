@@ -61,11 +61,18 @@ const CHARACTER_SLUGS = new Set([
   "build-verso",
   "character-stats",
   "tier-list",
-  "eloise",
-  "jules",
-  "lucie",
-  "haircuts",
-  "outfits",
+  "Eloise",
+  "Jules",
+  "Lucie",
+  "Haircuts",
+  "Outfits",
+  "Gustave",
+  "Lune",
+  "Maelle",
+  "Verso",
+  "Sciel",
+  "Monoco",
+  "Esquie",
 ]);
 
 const GEAR_SLUGS = new Set([
@@ -80,7 +87,7 @@ const COMBAT_SLUGS = new Set([
   "damage-mechanics",
   "how-to-parry",
   "enemy-weaknesses",
-  "enemies",
+  "Enemies",
 ]);
 
 const WALKTHROUGH_SLUGS = new Set([
