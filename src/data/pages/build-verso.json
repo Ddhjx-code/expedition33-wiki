@@ -1,14 +1,14 @@
 {
   "slug": "build-verso",
-  "title": "Expedition 33 Verso Build - Best Skills & Strategy",
-  "description": "Complete Verso build guide for Expedition 33 covering the Perfection system, best skills, Gaulteram/Dualiso/Sireso weapons, and build strategies.",
-  "keyword": "expedition 33 build verso",
-  "lastUpdated": "2025-12-15",
+  "title": "Verso Build Expedition 33 - Perfection Skills",
+  "description": "Verso's damage lives or dies on Perfection Rank - take a hit and it drops. Best skills in order, which of his three weapons to run, and the Pictos that hold S.",
+  "keyword": "verso build expedition 33",
+  "lastUpdated": "2026-12-01",
   "sections": [
     {
       "id": "verso-overview-perfection-system",
       "title": "Verso Overview & Perfection System",
-      "content": "<p>The enigmatic Verso joins your expedition at the start of Act 2. His history is unknown, but his combat prowess is undeniable. Verso is one of the strongest DPS characters in the game, capable of both devastating personal damage and powerful team support.</p><h3>Perfection Rank System</h3><p>As Verso attacks, dodges, parries, and uses skills, he accumulates Perfection. After gathering enough, his Rank increases through the tiers:</p><table><thead><tr><th>Rank</th><th>Effect</th></tr></thead><tbody><tr><td>D</td><td>Base damage (starting rank)</td></tr><tr><td>C</td><td>Slight damage increase</td></tr><tr><td>B</td><td>Moderate damage increase</td></tr><tr><td>A</td><td>High damage, skill bonuses begin (Powerful lasts 5 turns)</td></tr><tr><td>S</td><td>Maximum damage multiplier, full skill bonuses unlocked</td></tr></tbody></table><p><strong>Critical rule:</strong> Taking damage reduces Verso's Rank. This means defensive mastery (<a href=\"/how-to-parry\" style=\"color:var(--accent)\">Parrying</a> and Dodging) is essential for Verso players. If you can't reliably avoid hits, Verso's damage potential drops significantly.</p><p><strong>Pro tip:</strong> Critical hits grant bonus Perfection. Stacking Luck and Crit <a href=\"/best-pictos\" style=\"color:var(--accent)\">Pictos</a> helps Verso reach S-Rank faster and maintain it longer.</p>"
+      "content": "<p>The enigmatic Verso joins your expedition at the start of Act 2. His history is unknown, but his combat prowess is undeniable. Verso is one of the strongest DPS characters in the game, capable of both devastating personal damage and powerful team support.</p><h3>Perfection Rank System</h3><p>As Verso attacks, dodges, parries, and uses skills, he accumulates Perfection. After gathering enough, his Rank increases through the tiers:</p><table><thead><tr><th>Rank</th><th>Effect</th></tr></thead><tbody><tr><td>D</td><td>Base damage (starting rank)</td></tr><tr><td>C</td><td>Slight damage increase</td></tr><tr><td>B</td><td>Moderate damage increase</td></tr><tr><td>A</td><td>High damage, skill bonuses begin (Powerful lasts 5 turns)</td></tr><tr><td>S</td><td>Maximum damage multiplier, full skill bonuses unlocked</td></tr></tbody></table><p><strong>Critical rule:</strong> Taking damage reduces Verso's Rank. This means defensive mastery (<a href=\"/how-to-parry\" style=\"color:var(--accent)\">Parrying</a> and Dodging) is essential for Verso players. If you can't reliably avoid hits, Verso's damage potential drops significantly.</p><p><strong>Pro tip:</strong> Critical hits grant bonus Perfection. Stacking Luck and Crit <a href=\"/best-pictos\" style=\"color:var(--accent)\">Pictos</a> helps Verso reach S-Rank faster and maintain it longer.</p><p>Want the short version alongside the other five characters? The <a href=\"/best-builds\">Expedition 33 best builds</a> page carries a condensed Verso section plus the Gustave, Lune, Maelle, Sciel and Monoco setups.</p>"
     },
     {
       "id": "best-skills",

@@ -3,17 +3,22 @@ import { getAllSlugs, getPageContent } from "@/lib/content";
 
 const BASE_URL = "https://expedition33.wiki";
 
+// A page with no lastUpdated gets no lastModified at all rather than "now":
+// the build timestamp changes on every deploy and teaches crawlers to ignore
+// the field. The home page (which has no source date) inherits the newest
+// content date for the same reason.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const slugs = getAllSlugs();
+  let latest = 0;
 
-  const contentPages: MetadataRoute.Sitemap = slugs.map((slug) => {
+  const contentPages: MetadataRoute.Sitemap = getAllSlugs().map((slug) => {
     const content = getPageContent(slug);
+    const updated = content?.lastUpdated ? new Date(content.lastUpdated) : undefined;
+    const valid = updated && !Number.isNaN(updated.getTime()) ? updated : undefined;
+    if (valid && valid.getTime() > latest) latest = valid.getTime();
     return {
       url: `${BASE_URL}/${slug}`,
-      lastModified: content?.lastUpdated
-        ? new Date(content.lastUpdated)
-        : new Date(),
-      changeFrequency: "weekly",
+      lastModified: valid,
+      changeFrequency: "weekly" as const,
       priority: 0.8,
     };
   });
@@ -21,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: BASE_URL,
-      lastModified: new Date(),
+      lastModified: latest ? new Date(latest) : undefined,
       changeFrequency: "daily",
       priority: 1.0,
     },
