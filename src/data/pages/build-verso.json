@@ -3,8 +3,13 @@
   "title": "Verso Build Expedition 33 - Perfection Skills",
   "description": "Verso's damage lives or dies on Perfection Rank - take a hit and it drops. Best skills in order, which of his three weapons to run, and the Pictos that hold S.",
   "keyword": "verso build expedition 33",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-17",
   "sections": [
+    {
+      "id": "verso-build-answer",
+      "title": "Verso Build: The Short Answer",
+      "content": "<p><strong>The best Verso build in Expedition 33 runs Gaulteram and treats every fight as a race to S-Rank: open with Light Holder and Assault Zero, then spend every turn at S-Rank on Phantom Stars and Follow Up &mdash; without taking a hit, because one hit drops the Rank and the damage with it.</strong></p>\n<table><thead><tr><th>Choice</th><th>Run this</th><th>Why</th></tr></thead><tbody><tr><td><strong>Weapon</strong></td><td>Gaulteram</td><td>Straight personal damage with an element Verso does not cover natively. Dualiso gives a second action every turn; Sireso turns Rank into a party-wide damage buff.</td></tr><tr><td><strong>Skills, in order</strong></td><td>Light Holder &rarr; Assault Zero &rarr; Phantom Stars &rarr; Follow Up (Strike Storm with high Crit)</td><td>Light Holder is the best AP-for-Rank builder and Assault Zero is the cheap backup; Phantom Stars and Follow Up are the S-Rank payoffs, and Follow Up regularly reaches the 9,999 cap.</td></tr><tr><td><strong>Pictos</strong></td><td>Painted Power, Energising Start I&ndash;IV, Energising Parry, Full Strength, Warming Up</td><td>More AP on turn one means S-Rank sooner; Painted Power removes the damage cap once you get it.</td></tr><tr><td><strong>How to play</strong></td><td>Reach S-Rank in 2&ndash;3 turns, then never leave it. Parry everything, crit when you can.</td><td>Attacks, parries, dodges and crits build Perfection; any hit taken lowers the Rank. Luck is his most valuable attribute after Might.</td></tr></tbody></table>\n<p>The rest of this page breaks down each pick in order: the <a href=\"#verso-overview-perfection-system\">Perfection Rank system</a>, <a href=\"#best-skills\">skills</a>, <a href=\"#recommended-weapons\">weapons</a>, <a href=\"#pictos-lumina\">Pictos and Luminas</a>, and <a href=\"#build-strategies\">turn-by-turn strategies</a>.</p>"
+    },
     {
       "id": "verso-overview-perfection-system",
       "title": "Verso Overview & Perfection System",

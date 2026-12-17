@@ -3,8 +3,13 @@
   "title": "Lune Build Expedition 33 - DPS & Support",
   "description": "Two Lune builds for Expedition 33: elemental DPS that stacks Stains then consumes them, and a support setup that heals and debuffs. Skills, weapons and Pictos.",
   "keyword": "lune build expedition 33",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-17",
   "sections": [
+    {
+      "id": "lune-build-answer",
+      "title": "Lune Build: The Short Answer",
+      "content": "<p><strong>The best Lune build in Expedition 33 is a two-element rotation: cast a Fire skill so it leaves a Fire Stain, then consume that Stain with a Lightning skill &mdash; Immolation or Hell into Lightning Dance or Thunderfall. Stack several Stains first and unload them with Elemental Genesis for the biggest single hit.</strong></p>\n<table><thead><tr><th>Choice</th><th>Run this</th><th>Why</th></tr></thead><tbody><tr><td><strong>Weapon</strong></td><td>Trebuchim early and mid, Esquim or Cleim by endgame</td><td>Trebuchim generates random Stains and enables Elemental Genesis combos; Deminerim makes Electrify cost zero AP.</td></tr><tr><td><strong>Skills, in order</strong></td><td>Immolation or Hell &rarr; Lightning Dance or Thunderfall &rarr; Elemental Trick &rarr; Elemental Genesis</td><td>Fire skills leave the Stains that Lightning consumes for extra damage and hits; Elemental Trick builds four Stains and Genesis spends them all.</td></tr><tr><td><strong>Pictos</strong></td><td>Energising Start I&ndash;IV, Energising Turn, then Critical Burn, Burn Affinity, Healing Fire</td><td>AP first &mdash; more spells means more Stains &mdash; then the Burn package, which turns Immolation into party-wide crit and healing.</td></tr><tr><td><strong>How to play</strong></td><td>Plan two moves ahead: Fire then Lightning, or Earth then Cold for extra turns and cheaper casts.</td><td>She is also the only reliable healer in the roster, so she is usually the third slot whenever a fight needs both damage and sustain.</td></tr></tbody></table>\n<p>The rest of this page goes element by element: the <a href=\"#overview-stain-mechanic\">Stain mechanic</a>, <a href=\"#fire-skills\">Fire</a>, <a href=\"#cold-skills\">Cold</a>, <a href=\"#lightning-skills\">Lightning</a>, <a href=\"#earth-skills\">Earth</a> and <a href=\"#multi-element-support\">support skills</a>, plus <a href=\"#best-weapons\">weapons</a>, <a href=\"#pictos-lumina\">Pictos</a> and <a href=\"#build-synergies\">team synergies</a>.</p>"
+    },
     {
       "id": "overview-stain-mechanic",
       "title": "Lune Overview & Elemental Stain Mechanic",

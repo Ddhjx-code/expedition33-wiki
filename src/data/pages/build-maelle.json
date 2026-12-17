@@ -3,8 +3,13 @@
   "title": "Maelle Build Expedition 33 - Best Stance",
   "description": "Maelle's Stance decides her damage: Offensive is where the numbers are, Defensive farms AP on parries. Best skills, Medalum vs Jarum, and when to swap.",
   "keyword": "maelle build expedition 33",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-17",
   "sections": [
+    {
+      "id": "maelle-build-answer",
+      "title": "Maelle Build: The Short Answer",
+      "content": "<p><strong>The best Maelle build in Expedition 33 gets her into Virtuose Stance on turn one &mdash; Medalum does it automatically &mdash; and keeps her there. Open with Fencer's Flurry so every enemy takes 25% more damage from the whole party, then spend Virtuose turns on Sword Ballet.</strong></p>\n<table><thead><tr><th>Choice</th><th>Run this</th><th>Why</th></tr></thead><tbody><tr><td><strong>Weapon</strong></td><td>Medalum early, Jarum mid-to-late, Lithum for Mark parties</td><td>Medalum starts every fight in Virtuose; Jarum and Lithum also switch her to Virtuose on a counterattack, so parrying keeps her in her best stance.</td></tr><tr><td><strong>Skills, in order</strong></td><td>Fencer's Flurry &rarr; Sword Ballet &rarr; Pyrolyse or Phantom Strike</td><td>Fencer's Flurry applies Defenseless to all enemies; Sword Ballet is the single-target boss nuke; Pyrolyse stacks 21 Burn from Offensive Stance and Phantom Strike clears late-game groups.</td></tr><tr><td><strong>Pictos</strong></td><td>Painted Power, Energising Start I&ndash;IV, Full Strength, Augmented Counter I&ndash;III</td><td>Flat damage and more turns in Virtuose; for Burn teams add Critical Burn, Burn Affinity and Healing Fire.</td></tr><tr><td><strong>How to play</strong></td><td>Cycle stances instead of camping: every switch grants +1 AP. Parry in Defensive Stance to farm AP.</td><td>Defensive farms AP, Offensive applies debuffs, Virtuose is maximum damage with no real downside.</td></tr></tbody></table>\n<p>The rest of this page covers the <a href=\"#maelle-overview-stance-mechanic\">Stance system</a>, <a href=\"#best-skills\">skills by stance</a>, <a href=\"#recommended-weapons\">weapons and where to get them</a>, <a href=\"#pictos-lumina\">Pictos and Luminas</a>, <a href=\"#build-synergies\">team compositions</a> and <a href=\"#tips\">advanced tips</a>.</p>"
+    },
     {
       "id": "maelle-overview-stance-mechanic",
       "title": "Maelle Overview & Stance Mechanic",

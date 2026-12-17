@@ -3,8 +3,13 @@
   "title": "Expedition 33 Walkthrough - Full Story Guide",
   "description": "Complete walkthrough for Clair Obscur Expedition 33 covering Prologue through Act 3, all main quests, difficulty options, and missable content warnings.",
   "keyword": "expedition 33 walkthrough",
-  "lastUpdated": "2025-12-15",
+  "lastUpdated": "2026-12-17",
   "sections": [
+    {
+      "id": "walkthrough-answer",
+      "title": "Expedition 33 Walkthrough: The Short Version",
+      "content": "<p><strong>This Expedition 33 walkthrough follows the main story in order: the Prologue, six Act 1 areas from Spring Meadows to Stone Wave Cliffs, six Act 2 areas from the Forgotten Battlefield to the Monolith, then Act 3 in Lumi&egrave;re &mdash; 14 primary dungeon locations connected by the overworld map, The Continent.</strong></p>\n<ul><li><a href=\"#prologue\"><strong>Prologue</strong></a> &mdash; Gustave, the Gommage, and two missables: the Old Key and the optional Mime.</li><li><a href=\"#act-1\"><strong>Act 1</strong></a> &mdash; Spring Meadows (3&ndash;5) &rarr; Flying Waters (8) &rarr; Ancient Sanctuary (12) &rarr; Gestral Village (15) &rarr; Esquie's Nest (17) &rarr; Stone Wave Cliffs (19). Ends with Lampmaster and the White-Haired Man; unlocks swimming.</li><li><a href=\"#act-2\"><strong>Act 2</strong></a> &mdash; Forgotten Battlefield (23) &rarr; Monoco's Station (25) &rarr; Old Lumi&egrave;re (28) &rarr; Visages (32) &rarr; Sirene (37) &rarr; The Monolith (43). Ends at the Paintress.</li><li><a href=\"#act-3-postgame\"><strong>Act 3 &amp; postgame</strong></a> &mdash; Lumi&egrave;re and the finale; the whole map reopens for cleanup, and nothing except the flagged missables is locked out.</li></ul>\n<p>Difficulty can be changed at any time without affecting trophies. Only four things in the game are permanently missable: the Old Key before leaving the second Prologue section, the Prologue Mime, one optional camp interaction in Sinister Cave, and a conversation with Maelle in Act 3 &mdash; all detailed under <a href=\"#missable-content\">missable content</a>.</p>"
+    },
     {
       "id": "overview-difficulty",
       "title": "Overview & Difficulty Options",
